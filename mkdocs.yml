@@ -29,7 +29,7 @@ extra_javascript:
 
 nav:
   - Home: index.md
-  - OptiFlightC showcase: optiflightc.md
+  - Results gallery: gallery.md
   - User guide:
       - Contents: guide/index.md
       - 1. Installation: guide/01-installation.md
