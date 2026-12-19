@@ -242,6 +242,10 @@ Public code: C++17 · CMake · IPOPT (optional, via pkg-config) · nlohmann/json
 
 The production solver was designed exclusively as a product for **Singular Aircraft** and, for privacy reasons towards the company, it is **not** part of this repository. This repo shares the **knowledge**: the research, the mathematical methods and their application in code, documented through equations, diagrams, pseudocode, figures and results. On top of that it includes [`code/`](code/), an independent implementation written from scratch from the thesis equations, with a generic aircraft, its own optimisation pipeline and runnable examples. Its [scope](docs/code/index.md#scope) lists what is and is not included.
 
+## Related projects
+
+- **[OptiBalloonC](https://github.com/pablourioste/OptiBalloonC)**: optimal trajectory planning of stratospheric superpressure balloons that surf the wind layers by changing altitude. It shares a very similar optimal-control core (direct collocation, exact derivatives with CppAD, IPOPT).
+
 ## Author & citation
 
 **Pablo Urioste Alarcón** ([LinkedIn](https://www.linkedin.com/in/pablo-urioste-alarcón-239804235)), supervised by Dr. Àlex Ferrer Ferré (CIMNE / UPC).
