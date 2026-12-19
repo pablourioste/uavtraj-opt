@@ -53,7 +53,7 @@ On Windows PowerShell, `.\utils\install_ipopt.ps1` installs the official IPOPT b
 
 ## Results gallery: real terrain, real aircraft, simulator-validated
 
-The full optimiser behind the thesis is not published, but its results are: real Spanish terrain (Copernicus GLO-90), restricted airspace (ENAIRE) and two real aircraft models (Cessna 172P and DHC-6 Twin Otter).
+The full optimiser behind the thesis (OptiFlightC, a private repository) is not published, but its results are: real Spanish terrain (Copernicus GLO-90), restricted airspace (ENAIRE) and two real aircraft models (Cessna 172P and DHC-6 Twin Otter).
 
 <p align="center">
   <img src="docs/assets/figures/gallery/E02_min_time_vs_min_fuel_DHC6.gif" width="49%" alt="Pyrenees mission of a DHC-6, minimum time against minimum fuel">
