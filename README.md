@@ -47,17 +47,17 @@ cd code && bash run.sh                                       # build, tests, all
 On Windows PowerShell, `.\utils\install_ipopt.ps1` installs the official IPOPT binaries once, and `.\run.ps1` then builds with Visual Studio. Without IPOPT, everything else still builds and runs, and the two optimisation use cases are skipped. Iteration counts in the table are from IPOPT 3.11.9 on Linux; 3.14 on Windows reaches the same optima in slightly different counts.
 
 > [!IMPORTANT]
-> **What the code in this repository is.** The thesis solver was designed exclusively as a product for [Singular Aircraft](https://singularaircraft.com/inicio). For privacy and confidentiality reasons towards the company, its software repository is not shared, and no source code from it is here. The [OptiFlightC showcase](docs/optiflightc.md) shows only its results, figures and a description. What this repository shares is the knowledge behind it (research, formulations, constraints, cost functions, warm-start strategy) and a **clean-room implementation** in [`code/`](code/). That implementation was written from the thesis equations, with its own structure, naming and settings, and a generic aircraft built from public data. It includes its own optimiser: collocation problems for both models, solved with IPOPT. Production-only features (terrain, geofences, real aircraft data, mission formats, autopilot export) are not included.
+> **What the code in this repository is.** The thesis solver was designed exclusively as a product for [Singular Aircraft](https://singularaircraft.com/inicio). For privacy and confidentiality reasons towards the company, its software repository is not shared, and no source code from it is here. The [results gallery](docs/gallery.md) shows only results, figures and a description. What this repository shares is the knowledge behind it (research, formulations, constraints, cost functions, warm-start strategy) and a **clean-room implementation** in [`code/`](code/). That implementation was written from the thesis equations, with its own structure, naming and settings, and a generic aircraft built from public data. It includes its own optimiser: collocation problems for both models, solved with IPOPT. Production-only features (terrain, geofences, real aircraft data, mission formats, autopilot export) are not included.
 
 📄 **Full thesis (PDF):** [`thesis/Optimal_3D_Trajectory_Planning_Thesis_Urioste.pdf`](thesis/Optimal_3D_Trajectory_Planning_Thesis_Urioste.pdf)
 
-## OptiFlightC showcase: real terrain, real aircraft, simulator-validated
+## Results gallery: real terrain, real aircraft, simulator-validated
 
-This repository is the public window onto **OptiFlightC**, the full optimiser behind the thesis. Its solver is not published, but its results are: real Spanish terrain (Copernicus GLO-90), restricted airspace (ENAIRE) and two real aircraft models (Cessna 172P and DHC-6 Twin Otter).
+The full optimiser behind the thesis is not published, but its results are: real Spanish terrain (Copernicus GLO-90), restricted airspace (ENAIRE) and two real aircraft models (Cessna 172P and DHC-6 Twin Otter).
 
 <p align="center">
-  <img src="docs/assets/figures/optiflightc/E02_min_time_vs_min_fuel_DHC6.gif" width="49%" alt="Pyrenees mission of a DHC-6, minimum time against minimum fuel">
-  <img src="docs/assets/figures/optiflightc/E06_mission_C172P.gif" width="49%" alt="Rías Baixas patrol of a Cessna 172P">
+  <img src="docs/assets/figures/gallery/E02_min_time_vs_min_fuel_DHC6.gif" width="49%" alt="Pyrenees mission of a DHC-6, minimum time against minimum fuel">
+  <img src="docs/assets/figures/gallery/E06_mission_C172P.gif" width="49%" alt="Rías Baixas patrol of a Cessna 172P">
 </p>
 
 | Mission | Aircraft | Objective | Time | Distance | Fuel |
@@ -72,10 +72,10 @@ This repository is the public window onto **OptiFlightC**, the full optimiser be
 - **FlightGear:** a 3-D replay of E06 to check geometry and clearance visually. No numerical FlightGear validation is published.
 
 <p align="center">
-  <a href="docs/optiflightc.md"><img src="docs/assets/figures/optiflightc/E06_flightgear_replay.png" width="85%" alt="E06 trajectory replayed in FlightGear"></a>
+  <a href="docs/gallery.md"><img src="docs/assets/figures/gallery/E06_flightgear_replay.png" width="85%" alt="E06 trajectory replayed in FlightGear"></a>
 </p>
 
-➡️ **[Full showcase: maps, profiles, aircraft, JSBSim validation and limits](docs/optiflightc.md)**
+➡️ **[Full gallery: maps, profiles, aircraft, JSBSim validation and limits](docs/gallery.md)**
 
 ## Deeper results
 
