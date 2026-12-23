@@ -46,7 +46,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install IPOPT
-        run: sudo apt-get update && sudo apt-get install -y coinor-libipopt-dev pkg-config
+        run: sudo apt-get update && sudo apt-get install -y coinor-libipopt-dev liblapack-dev libblas-dev pkg-config
       - name: Configure (IPOPT required)
         run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DOFC_IPOPT=ON
       - name: Build
@@ -66,7 +66,7 @@ jobs:
       - name: Install IPOPT, build (IPOPT required), test, run the optimisation use cases
         run: |
           ./utils/install_ipopt.ps1
-          cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DOFC_IPOPT=ON
+          cmake -S . -B build -A x64 -DOFC_IPOPT=ON
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           cmake --build build --config Release
           if ($LASTEXITCODE) { exit $LASTEXITCODE }

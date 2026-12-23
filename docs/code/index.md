@@ -8,7 +8,7 @@
 
 ## Quick start
 
-Requirements: CMake ≥ 3.14 and a C++17 compiler (GCC, Clang or MSVC). For the optimiser, IPOPT and `pkg-config` (`sudo apt install coinor-libipopt-dev pkg-config` on Linux / WSL, `brew install ipopt pkg-config` on macOS). Python with `numpy` and `matplotlib` is only needed for the figures. The [User guide](../guide/index.md) explains every step in detail, from installation to the mathematical formulation and the IPOPT options.
+Requirements: CMake ≥ 3.14 and a C++17 compiler (GCC, Clang or MSVC). For the optimiser, IPOPT and `pkg-config` (`sudo apt install coinor-libipopt-dev liblapack-dev libblas-dev pkg-config` on Linux / WSL, `brew install ipopt pkg-config` on macOS). Python with `numpy` and `matplotlib` is only needed for the figures. The [User guide](../guide/index.md) explains every step in detail, from installation to the mathematical formulation and the IPOPT options.
 
 ```bash
 cd code

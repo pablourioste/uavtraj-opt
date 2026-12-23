@@ -670,7 +670,8 @@ double fuelOf(const ocp::Trajectory& t, int massIdx) {
 
 bool optimiserMissing() {
     if (nlp::available()) return false;
-    std::printf("skipped: this build has no IPOPT. Install it (e.g. apt install coinor-libipopt-dev pkg-config)\n"
+    std::printf("skipped: this build has no IPOPT. Install it (e.g. apt install coinor-libipopt-dev liblapack-dev "
+                "libblas-dev pkg-config)\n"
                 "and reconfigure; CMake links it automatically when pkg-config finds it.\n");
     return true;
 }

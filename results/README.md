@@ -32,3 +32,16 @@ So `no_ws_fc_*` is **not** a cold start; it measures the value of the intermedia
 | `*_iters` | – | IPOPT iterations of that stage |
 | `*_final_mass_kg` | kg | mass at the end of the trajectory (initial mass 4000 kg; exactly 4000.0 marks a non-physical, failed run) |
 | `*_flight_time_s` | s | flight time of the resulting trajectory |
+
+# warmstart_study.csv
+
+Aggregated results of the [warm-start study](../docs/code/warmstart-study.md) with the public code: one row per mission family, level and stage, 20 missions each.
+
+| Column | Meaning |
+|---|---|
+| `family`, `level` | mission family, and number of zones, walls or waypoints |
+| `stage` | `UF` (point mass) or `FC` (6-DoF) |
+| `cold_solved`, `warm_solved`, `both_solved` | missions converged and verified |
+| `cold_median_iter`, `warm_median_iter` | median IPOPT iterations of that stage, over the missions both starts solve |
+| `warm_better_1pct`, `cold_better_1pct` | missions where that start reaches a cost at least 1 % lower |
+| `cold_median_total_ms`, `warm_median_total_ms` | median wall-clock time of the whole pipeline over all missions, failed ones included; two runs shared the machine |

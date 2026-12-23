@@ -92,6 +92,8 @@ M-04   WS>UF>FC   |    283 | solved      103     528  | acceptable  131    1125 
 
 ![Warm-start benchmark](../assets/figures/code/uc09_benchmark.png)
 
+These four missions are easy enough for a cold start. The [warm-start study](warmstart-study.md) runs the same comparison on 320 random missions and shows where it fails.
+
 How to read the results, against the thesis's claims ([14. Warm-start benchmark](../14-results-warmstart.md)):
 
 - **Seed quality.** The warm start's largest collocation defect is 0.25–0.92 (normalised), against 3.0–3.7 for the cold start. The projected UF optimum gives the FC stage a defect of 3.0–3.6, against 11–36 for the run flown by the FC autopilot.

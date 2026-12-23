@@ -25,7 +25,7 @@ bash run.sh -t     # build and tests only
 
 | System | Install |
 |---|---|
-| Ubuntu / Debian / WSL | `sudo apt install coinor-libipopt-dev pkg-config` |
+| Ubuntu / Debian / WSL | `sudo apt install coinor-libipopt-dev liblapack-dev libblas-dev pkg-config` |
 | macOS (Homebrew) | `brew install ipopt pkg-config` |
 | Windows (PowerShell) | `.\utils\install_ipopt.ps1` (official COIN-OR binaries, sets `IPOPT_DIR`); needs Visual Studio 2022+ with the C++ tools, which `run.ps1` then uses |
 

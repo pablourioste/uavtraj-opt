@@ -31,7 +31,7 @@ All later commands are run from this `code/` folder.
 
 ```bash
 sudo apt update
-sudo apt install build-essential cmake coinor-libipopt-dev pkg-config
+sudo apt install build-essential cmake coinor-libipopt-dev liblapack-dev libblas-dev pkg-config
 ```
 
 The distribution package provides IPOPT with the MUMPS linear solver. CMake finds it through `pkg-config`.
