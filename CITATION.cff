@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Optimal 3D Trajectory Planning for a Fixed-Wing UAV: Minimum-Time / Minimum-Fuel OCP with Hybrid A* Warm Start"
-type: thesis
+type: software
 authors:
   - family-names: "Urioste Alarcón"
     given-names: "Pablo"
@@ -20,3 +20,13 @@ keywords:
   - IPOPT
   - UAV
   - Hybrid A*
+preferred-citation:
+  type: thesis
+  thesis-type: "Bachelor's thesis"
+  title: "Optimal 3D Trajectory Planning for a Fixed-Wing UAV: Minimum-Time / Minimum-Fuel OCP with Hybrid A* Warm Start"
+  authors:
+    - family-names: "Urioste Alarcón"
+      given-names: "Pablo"
+  institution:
+    name: "Universitat Politècnica de Catalunya"
+  year: 2026
