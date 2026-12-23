@@ -5,7 +5,7 @@
 [![code](https://github.com/pablourioste/uavtraj-opt/actions/workflows/code.yml/badge.svg)](https://github.com/pablourioste/uavtraj-opt/actions/workflows/code.yml)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Solver](https://img.shields.io/badge/NLP-IPOPT-257de0)
-[![License](https://img.shields.io/badge/license-MIT%20code%20%C2%B7%20CC%20BY%20docs-yellow)](NOTICE.md)
+[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-yellow)](NOTICE.md)
 ![UPC](https://img.shields.io/badge/UPC-ESEIAAT-orange)
 
 <p align="center">
@@ -115,7 +115,7 @@ thesis/    full thesis (PDF)                      results/   benchmark tables (C
 
 ## Citation and license
 
-Cite with [CITATION.cff](CITATION.cff). Code under [MIT](LICENSE-CODE), documentation and figures under [CC BY 4.0](LICENSE); exclusions and trademarks in [NOTICE](NOTICE.md). Supervised by Dr. Àlex Ferrer Ferré (CIMNE / UPC).
+Cite with [CITATION.cff](CITATION.cff). Code, documentation and figures are free for noncommercial use, including study and research, under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use needs written permission. Exclusions and trademarks in [NOTICE](NOTICE.md). Supervised by Dr. Àlex Ferrer Ferré (CIMNE / UPC).
 
 ---
 

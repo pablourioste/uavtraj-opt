@@ -300,4 +300,4 @@ pip install clang-format==18.1.8
 clang-format -i include/ofc/*.hpp src/*.cpp src/*/*.cpp tests/*.cpp tests/*.hpp
 ```
 
-Licence: MIT ([LICENSE-CODE](../LICENSE-CODE)). `third_party/nlohmann/json.hpp`: MIT, © Niels Lohmann. IPOPT (linked, not bundled): EPL-2.0.
+Licence: PolyForm Noncommercial 1.0.0 ([LICENSE](../LICENSE)). `third_party/nlohmann/json.hpp`: MIT, © Niels Lohmann. IPOPT (linked, not bundled): EPL-2.0.

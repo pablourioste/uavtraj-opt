@@ -1,12 +1,13 @@
-﻿# Notice
+# Notice
 
 Copyright (c) 2026 Pablo Urioste Alarcón
 
 | Part | Licence |
 |---|---|
-| Documentation (`docs/`), figures (`docs/assets/`), aggregated results (`results/`) | CC BY 4.0, see [LICENSE](LICENSE) |
-| Source code (`code/`, except `code/third_party/`) | MIT, see [LICENSE-CODE](LICENSE-CODE) |
+| Documentation (`docs/`), figures (`docs/assets/`), aggregated results (`results/`) | PolyForm Noncommercial 1.0.0, see [LICENSE](LICENSE) |
+| Source code (`code/`, except `code/third_party/`) | PolyForm Noncommercial 1.0.0, see [LICENSE](LICENSE) |
 | `code/third_party/nlohmann/json.hpp` (JSON for Modern C++ 3.12.0) | MIT, © 2013–2025 Niels Lohmann; licence header kept in the file |
+| Photos in `docs/assets/photos/` | Original authors and licences, see [ATTRIBUTION](docs/assets/photos/ATTRIBUTION.md) |
 | Thesis PDF (`thesis/`) | Published for reading. All rights reserved by the author unless stated otherwise; third-party material inside it keeps its original rights. |
 
 ## Exclusions and trademarks
