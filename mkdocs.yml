@@ -69,6 +69,7 @@ nav:
       - Use cases: code/use-cases.md
       - Worked examples and design scenarios: code/examples.md
       - "Warm-start study: when it pays off": code/warmstart-study.md
+      - Canyon run: code/canyon-run.md
       - Aircraft file format: code/aircraft-format.md
   - Appendix:
       - Coordinate frames: appendix-frames.md

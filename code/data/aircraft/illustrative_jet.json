@@ -1,0 +1,90 @@
+{
+  "name": "illustrative_jet",
+  "source": "Round illustrative numbers for the canyon demo (point mass only). Not a model of any real aircraft.",
+  "mass": {
+    "m0_kg": 12000.0,
+    "m_empty_kg": 8500.0,
+    "fuel_max_kg": 3500.0
+  },
+  "geometry": {
+    "S_m2": 28.0,
+    "b_m": 10.0,
+    "c_mac_m": 3.4
+  },
+  "inertia": {
+    "Ixx": 13000.0,
+    "Iyy": 75000.0,
+    "Izz": 85000.0,
+    "Ixz": 1300.0
+  },
+  "propulsion": {
+    "P_max_W": 20000000.0,
+    "eta_p": 0.8,
+    "sfc_kg_per_kWh": 0.4,
+    "thrust_z_offset_m": 0.0
+  },
+  "envelope": {
+    "V_ne": 300.0,
+    "V_cruise": 220.0,
+    "h_min_m": 60.0,
+    "n_min": -2.0,
+    "n_max": 7.0,
+    "phi_max_deg": 78.0,
+    "theta_min_deg": -30.0,
+    "theta_max_deg": 40.0,
+    "gamma_min_deg": -15.0,
+    "gamma_max_deg": 15.0,
+    "alpha_min_deg": -5.0,
+    "alpha_max_deg": 20.0
+  },
+  "actuators": {
+    "de_max_deg": 25.0,
+    "da_max_deg": 25.0,
+    "dr_max_deg": 25.0,
+    "p_max_dps": 120.0,
+    "q_max_dps": 60.0,
+    "r_max_dps": 60.0
+  },
+  "aero": {
+    "lift": {
+      "CL0": 0.05,
+      "CLa": 4.0,
+      "CLq": 7.95,
+      "CLde": 0.13
+    },
+    "drag": {
+      "CD0": 0.022,
+      "k": 0.14
+    },
+    "side": {
+      "CY0": 0.0,
+      "CYb": -0.98,
+      "CYp": 0.0,
+      "CYr": 0.0,
+      "CYda": 0.075,
+      "CYdr": 0.19
+    },
+    "roll": {
+      "Cl0": 0.0,
+      "Clb": -0.13,
+      "Clp": -0.51,
+      "Clr": 0.25,
+      "Clda": 0.17,
+      "Cldr": 0.0024
+    },
+    "pitch": {
+      "Cm0": 0.0135,
+      "Cma": -2.74,
+      "Cmq": -38.21,
+      "Cmde": -0.99
+    },
+    "yaw": {
+      "Cn0": 0.0,
+      "Cnb": 0.073,
+      "Cnp": -0.069,
+      "Cnr": -0.095,
+      "Cnda": -0.011,
+      "Cndr": -0.069
+    }
+  }
+}

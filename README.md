@@ -9,9 +9,9 @@
 ![UPC](https://img.shields.io/badge/UPC-ESEIAAT-orange)
 
 <p align="center">
-  <img src="docs/assets/figures/code/warmstart_cover.gif" width="100%" alt="The same mission from two initial guesses. From a straight line IPOPT stops at an infeasible point; from a Hybrid A* path it finds the optimal trajectory around three walls">
+  <img src="docs/assets/figures/code/canyon_run.gif" width="100%" alt="A fast jet flies low through a winding canyon, banking hard between the walls along the trajectory computed by the optimiser">
 </p>
-<p align="center"><sub>The same mission, the same solver, two first guesses. Computed with the public code in this repository.</sub></p>
+<p align="center"><sub>Minimum-time canyon run: 24 km in 86 s, 42 no-fly walls, banking up to 73°. Solved in 63 IPOPT iterations (2.4 s) by the public code in this repository. Point-mass model of an illustrative jet, drawn larger than life. <a href="docs/code/canyon-run.md">How to reproduce it</a>.</sub></p>
 
 Bachelor's thesis (UPC-ESEIAAT) developed at **CIMNE** in collaboration with **Singular Aircraft**.
 
@@ -23,6 +23,11 @@ Bachelor's thesis (UPC-ESEIAAT) developed at **CIMNE** in collaboration with **S
 ## Why a warm start matters
 
 A trajectory optimiser improves a guess. If the guess is a straight line through an obstacle, it may never find the way around. The warm start hands it a path that already goes around, flown by a model of the aircraft.
+
+<p align="center">
+  <img src="docs/assets/figures/code/warmstart_cover.gif" width="100%" alt="The same mission from two initial guesses. From a straight line IPOPT stops at an infeasible point; from a Hybrid A* path it finds the optimal trajectory around three walls">
+</p>
+<p align="center"><sub>The same mission, the same solver, two first guesses. Computed with the public code in this repository.</sub></p>
 
 I measured when that pays off on **320 random missions**, each solved from a cold and from a warm start:
 
